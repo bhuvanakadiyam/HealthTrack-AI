@@ -1,0 +1,77 @@
+
+symptoms,condition
+fever cough sore throat runny nose,Common Cold
+cough sneezing mild fever nasal congestion,Common Cold
+runny nose sore throat cough fatigue,Common Cold
+nasal congestion sneezing cough,Common Cold
+sore throat runny nose mild headache,Common Cold
+high fever body pain fatigue chills,Influenza
+fever muscle pain headache weakness,Influenza
+chills cough high fever body aches,Influenza
+fatigue fever dry cough muscle pain,Influenza
+headache chills fever joint pain,Influenza
+sneezing itchy eyes runny nose,Allergic Rhinitis
+nasal congestion itchy nose watery eyes,Allergic Rhinitis
+sneezing runny nose nasal itching,Allergic Rhinitis
+watery eyes sneezing nasal congestion,Allergic Rhinitis
+itchy eyes runny nose frequent sneezing,Allergic Rhinitis
+headache nausea light sensitivity,Migraine
+severe headache vomiting sensitivity to light,Migraine
+one sided headache nausea dizziness,Migraine
+throbbing headache sound sensitivity,Migraine
+headache visual disturbance nausea,Migraine
+frequent urination increased thirst fatigue,Diabetes
+excessive thirst frequent urination blurred vision,Diabetes
+increased hunger fatigue weight loss,Diabetes
+frequent urination dry mouth weakness,Diabetes
+blurred vision increased thirst fatigue,Diabetes
+stomach pain nausea vomiting diarrhea,Food Poisoning
+abdominal cramps diarrhea vomiting,Food Poisoning
+nausea stomach cramps fever diarrhea,Food Poisoning
+vomiting abdominal pain weakness,Food Poisoning
+diarrhea nausea stomach pain fatigue,Food Poisoning
+burning urination frequent urination pelvic pain,Urinary Tract Infection
+painful urination cloudy urine frequent urination,Urinary Tract Infection
+urinary urgency burning sensation pelvic discomfort,Urinary Tract Infection
+frequent urination lower abdominal pain,Urinary Tract Infection
+burning urination cloudy urine pelvic pain,Urinary Tract Infection
+sneezing cough sore throat mild fever,Respiratory Infection
+cough chest congestion fatigue sore throat,Respiratory Infection
+fever cough nasal congestion weakness,Respiratory Infection
+sore throat cough chest discomfort,Respiratory Infection
+cough fatigue mild fever congestion,Respiratory Infection
+joint pain muscle stiffness swelling,Arthritis
+joint swelling morning stiffness joint pain,Arthritis
+knee pain joint stiffness reduced mobility,Arthritis
+finger joint pain swelling stiffness,Arthritis
+joint discomfort muscle stiffness fatigue,Arthritis
+back pain muscle stiffness limited movement,Muscle Strain
+muscle soreness back pain tenderness,Muscle Strain
+neck pain muscle tightness reduced movement,Muscle Strain
+shoulder pain muscle stiffness tenderness,Muscle Strain
+muscle pain after physical activity weakness,Muscle Strain
+heartburn chest discomfort acid reflux,Basic Acid Reflux
+burning chest sensation sour taste,Basic Acid Reflux
+acid reflux throat irritation after meals,Basic Acid Reflux
+stomach burning burping sour taste,Basic Acid Reflux
+heartburn bloating acid regurgitation,Basic Acid Reflux
+dizziness nausea loss of balance,Vertigo
+spinning sensation dizziness nausea,Vertigo
+balance problems spinning sensation,Vertigo
+dizziness head movement nausea,Vertigo
+unsteadiness spinning sensation ear discomfort,Vertigo
+fatigue weakness pale skin shortness of breath,Anemia
+tiredness dizziness pale skin weakness,Anemia
+fatigue headache weakness cold hands,Anemia
+shortness of breath tiredness dizziness,Anemia
+weakness pale skin rapid heartbeat,Anemia
+sneezing itchy skin skin rash watery eyes,Allergic Reaction
+skin rash itching redness swelling,Allergic Reaction
+itchy skin hives redness swelling,Allergic Reaction
+skin irritation rash itching watery eyes,Allergic Reaction
+redness swelling itching skin rash,Allergic Reaction
+headache fatigue poor concentration sleepiness,Sleep Deprivation
+daytime sleepiness difficulty concentrating irritability,Sleep Deprivation
+tiredness low energy poor concentration, Sleep Deprivation
+fatigue irritability daytime drowsiness,Sleep Deprivation
+difficulty concentrating headache tiredness,Sleep Deprivation
