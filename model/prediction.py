@@ -5,18 +5,17 @@ import re
 from pathlib import Path
 
 
-# -----------------------------------------
+
 # 1. MODEL PATH
-# -----------------------------------------
+
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 MODEL_PATH = BASE_DIR / "model" / "healthtrack_model.joblib"
 
 
-# -----------------------------------------
 # 2. LOAD TRAINED MODEL
-# -----------------------------------------
+
 
 def load_model():
 
@@ -32,9 +31,9 @@ def load_model():
     return joblib.load(MODEL_PATH)
 
 
-# -----------------------------------------
+
 # 3. PREDICT POTENTIAL CONDITIONS
-# -----------------------------------------
+
 
 def predict_conditions(symptoms, top_n=3):
 
@@ -77,9 +76,9 @@ def predict_conditions(symptoms, top_n=3):
     if not known_words:
         return []
 
-    # -------------------------------------
+    
     # 4. GENERATE PREDICTIONS
-    # -------------------------------------
+    
 
     probabilities = model.predict_proba(
         [cleaned_symptoms]
@@ -87,9 +86,9 @@ def predict_conditions(symptoms, top_n=3):
 
     classes = model.classes_
 
-    # -------------------------------------
+    
     # 5. SORT TOP PREDICTIONS
-    # -------------------------------------
+    
 
     sorted_indices = probabilities.argsort()[::-1]
 
@@ -110,9 +109,9 @@ def predict_conditions(symptoms, top_n=3):
     return results
 
 
-# -----------------------------------------
+
 # 6. TEST PREDICTION ENGINE
-# -----------------------------------------
+
 
 if __name__ == "__main__":
 

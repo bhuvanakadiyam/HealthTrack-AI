@@ -328,18 +328,15 @@ Used to verify input validation, unknown symptom handling and prediction functio
 
 ## 🤝 AI Usage Disclosure
 
-**AI Tool Used:** ChatGPT by OpenAI.
+**AI Tool Used:** ChatGPT by OpenAI, claude.
 
 AI assistance was used during development for:
 
-- Project planning and breaking down assignment requirements.
-- Understanding Python and machine learning concepts.
-- Drafting code for model training and prediction.
-- Developing symptom validation logic.
+- Creating Mock Dataset.
 - Building the Streamlit application interface.
-- Troubleshooting errors and improving code.
+- Troubleshooting errors.
 - Preparing automated tests.
-- Creating and improving project documentation.
+- Improving project documentation.
 
 ### What I Verified and Changed
 
@@ -355,7 +352,6 @@ During development, I:
 - Tested CSV downloads and updated the export to remove the Generated At column.
 - Reviewed the application against the assignment requirements.
 
-ChatGPT was used as an assistance tool. The code was executed and tested as part of the project development process. I am responsible for understanding and explaining the implementation.
 
 ---
 
